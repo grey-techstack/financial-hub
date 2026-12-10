@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09 06:41",
+ "generated_at": "2026-12-10 10:20",
  "sources": {
   "sp500": "ok (503)",
   "ndx": "ok (101)",
@@ -8,19 +8,19 @@
   "sp400": "ok (400)",
   "sp600": "ok (603)",
   "tsx": "ok (219)",
-  "us_universe": "ok (5572)"
+  "us_universe": "ok (5573)"
  },
  "quick": false,
  "symbols_quoted": 5571,
  "symbols_breadth": 5561,
- "estimates": 526,
+ "estimates": 510,
  "timings": {
-  "constituents": 7.2,
-  "quotes": 2.2,
-  "macro": 187.9,
-  "breadth": 510.5,
-  "valuation": 3.0,
+  "constituents": 5.8,
+  "quotes": 3.0,
+  "macro": 188.4,
+  "breadth": 148.2,
+  "valuation": 78.7,
   "report": 0.0
  },
- "total_seconds": 710.9
+ "total_seconds": 424.2
 }
