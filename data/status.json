@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 11:32",
+ "generated_at": "2026-12-12 11:50",
  "sources": {
   "sp500": "ok (503)",
   "ndx": "ok (101)",
@@ -11,16 +11,16 @@
   "us_universe": "ok (5570)"
  },
  "quick": false,
- "symbols_quoted": 5569,
- "symbols_breadth": 5559,
+ "symbols_quoted": 5570,
+ "symbols_breadth": 5560,
  "estimates": 526,
  "timings": {
-  "constituents": 4.5,
-  "quotes": 3.1,
-  "macro": 186.5,
-  "breadth": 517.7,
-  "valuation": 4.2,
+  "constituents": 4.8,
+  "quotes": 3.2,
+  "macro": 186.4,
+  "breadth": 521.1,
+  "valuation": 4.6,
   "report": 0.0
  },
- "total_seconds": 716.1
+ "total_seconds": 720.3
 }
