@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17 02:18",
+ "generated_at": "2026-12-18 01:27",
  "sources": {
   "sp500": "ok (503)",
-  "ndx": "ok (101)",
+  "ndx": "cached 2026-12-17 (101): HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)",
   "dow": "ok (30)",
   "sox": "fallback file (30): Nasdaq indexes 無 SOX 權重資料",
   "sp400": "ok (400)",
@@ -13,14 +13,14 @@
  "quick": false,
  "symbols_quoted": 5569,
  "symbols_breadth": 5558,
- "estimates": 526,
+ "estimates": 510,
  "timings": {
-  "constituents": 12.9,
-  "quotes": 2.2,
-  "macro": 187.6,
-  "breadth": 102.7,
-  "valuation": 7.3,
+  "constituents": 63.3,
+  "quotes": 5.0,
+  "macro": 188.9,
+  "breadth": 451.2,
+  "valuation": 81.0,
   "report": 0.0
  },
- "total_seconds": 312.8
+ "total_seconds": 789.4
 }
