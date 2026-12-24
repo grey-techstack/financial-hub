@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 02:14",
+ "generated_at": "2026-12-24 02:30",
  "sources": {
   "sp500": "ok (503)",
   "ndx": "cached 2026-12-17 (101): HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)",
@@ -8,19 +8,19 @@
   "sp400": "ok (400)",
   "sp600": "ok (603)",
   "tsx": "ok (219)",
-  "us_universe": "ok (5562)"
+  "us_universe": "ok (5559)"
  },
  "quick": false,
- "symbols_quoted": 5561,
- "symbols_breadth": 5550,
+ "symbols_quoted": 5557,
+ "symbols_breadth": 5546,
  "estimates": 526,
  "timings": {
-  "constituents": 64.7,
-  "quotes": 2.3,
-  "macro": 188.4,
-  "breadth": 101.1,
-  "valuation": 3.0,
+  "constituents": 63.7,
+  "quotes": 2.2,
+  "macro": 187.8,
+  "breadth": 104.7,
+  "valuation": 8.1,
   "report": 0.0
  },
- "total_seconds": 359.5
+ "total_seconds": 366.7
 }
