@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 02:41",
+ "generated_at": "2027-01-02 02:40",
  "sources": {
   "sp500": "ok (503)",
   "ndx": "cached 2026-12-17 (101): HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)",
@@ -7,20 +7,20 @@
   "sox": "fallback file (30): Nasdaq indexes 無 SOX 權重資料",
   "sp400": "ok (400)",
   "sp600": "ok (603)",
-  "tsx": "cached 2026-12-31 (219): 429 Client Error: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) for url: https://en.wikipedia.org/wiki/S%26P/TSX_Composite_Index",
+  "tsx": "ok (219)",
   "us_universe": "ok (5556)"
  },
  "quick": false,
  "symbols_quoted": 5555,
  "symbols_breadth": 5544,
- "estimates": 510,
+ "estimates": 526,
  "timings": {
-  "constituents": 63.2,
-  "quotes": 2.8,
-  "macro": 188.3,
-  "breadth": 147.4,
-  "valuation": 78.4,
+  "constituents": 64.5,
+  "quotes": 2.5,
+  "macro": 187.0,
+  "breadth": 103.1,
+  "valuation": 10.1,
   "report": 0.0
  },
- "total_seconds": 480.2
+ "total_seconds": 367.3
 }
